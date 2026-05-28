@@ -11,6 +11,7 @@ import HomeScreen from "./pages/HomeScreen";
 import HistoryScreen from "./pages/HistoryScreen";
 import DetailScreen from "./pages/DetailScreen";
 import AboutScreen from "./pages/AboutScreen"; 
+import LocationScreen from "./pages/LocationScreen"; 
 
 const Tab = createBottomTabNavigator();
 const Stack = createNativeStackNavigator();
@@ -60,6 +61,18 @@ function AppTabs() {
           ),
         }}
       />
+      
+      <Tab.Screen
+        name="Location"
+        component={LocationScreen}
+        options={{
+          tabBarLabel: "Lokasi",
+          tabBarIcon: ({ color }) => (
+            <MaterialIcons name="location-on" size={24} color={color} />
+          ),
+        }}
+      />
+
       <Tab.Screen
         name="About"
         component={AboutScreen}
